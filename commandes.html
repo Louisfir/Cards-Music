@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cards•Music — Mes commandes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Cards<span>•Music</span></a>
+    <form class="search" role="search">
+      <input type="search" placeholder="Rechercher un artiste, une carte…" aria-label="Recherche" />
+      <button type="submit" aria-label="Rechercher">🔎</button>
+    </form>
+    <nav class="nav">
+      <a href="explorer.html">Catégories</a>
+      <a href="packs.html">Mes packs</a>
+      <a href="commandes.html" class="active">Mes commandes</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header"><h1>Mes commandes</h1></div>
+    <section class="empty" aria-live="polite">
+      <div class="empty__icon">
+        <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">
+          <path fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+        </svg>
+      </div>
+      <h2>Vous n’avez aucune commande.</h2>
+      <p class="muted">Créez-vous un compte pour poursuivre…</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Besoin d’aide ? <a href="#">Contact</a></p>
+    <p class="muted">© 2025 — Music Cards</p>
+  </footer>
+</body>
+</html>
